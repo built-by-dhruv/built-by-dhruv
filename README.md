@@ -1,129 +1,71 @@
-# Hey, I'm Dhruv 👋
-
 <div align="center">
 
-### ML Engineer · AI Systems Builder
+<sub>JAIPUR, INDIA　 /　 APPLIED AI ENGINEERING</sub>
 
-<img src="https://komarev.com/ghpvc/?username=built-by-dhruv&label=PROFILE+VIEWS&style=flat-square" />
+# Dhruv Vaishnav
 
-<br/><br/>
+I build AI systems that listen, read and see.<br>
+From live client interviews to cameras on a factory floor.
 
-> **I build AI systems that move beyond experiments and into real-world deployment.**
-
-**Private LLMs · RAG · Computer Vision · Voice AI · ML Deployment**
+[**Portfolio & demos ↗**](https://built-by-dhruv.github.io/)　 · 　[LinkedIn](https://www.linkedin.com/in/built-by-dhruv/)　 · 　[X](https://x.com/built_by_dhruv)
 
 </div>
 
----
-
-## 🧠 About Me
-
-I'm **Dhruv Vaishnav**, an engineer focused on building practical AI systems end-to-end.
-
-My work sits at the intersection of **machine learning, backend engineering, and AI infrastructure** — taking ideas from models and prototypes to APIs, real-time systems, and production deployments.
-
-- 🧠 Building **private and self-hosted LLM systems**
-- 👁️ Developing **computer vision for monitoring and automation**
-- 🎙️ Creating **real-time AI voice agents**
-- ⚙️ Deploying **ML models, APIs, and inference infrastructure**
-- 🤖 Exploring **robotics and intelligent automation**
-
----
-
-## ⚡ What I Build
+## Selected builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Private AI Systems
-Self-hosted LLMs, RAG pipelines, vector search, private inference, and secure AI infrastructure.
+<sub>01　 /　 VOICE AI</sub>
+
+### A client for law students
+
+Students practise interviewing a simulated client in English or Québec French. Their course unlocks the right cases, and each interview ends with feedback.
+
+`LiveKit` `Next.js` `Supabase`
 
 </td>
 <td width="50%" valign="top">
 
-### 👁️ Computer Vision
-Object detection, YOLO pipelines, visual monitoring, gesture recognition, and automation systems.
+<sub>02　 /　 COMPUTER VISION</sub>
+
+### Eyes on the production line
+
+Is the conveyor moving? Is the gate closed? I built a pharmaceutical plant monitoring MVP to answer those questions from camera footage.
+
+`Video analytics` `MVP`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🎙️ Voice AI
-Real-time conversational agents combining speech recognition, LLM reasoning, and speech synthesis.
+<sub>03　 /　 PRIVATE AI</sub>
+
+### Self-hosted language models
+
+I deployed Qwen behind an access-controlled API and connected it to a document index so answers can draw on private files.
+
+`vLLM` `Qdrant` `FastAPI`
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🚀 ML Deployment
-FastAPI services, Docker, model serving, databases, cloud deployment, and production integrations.
+<sub>04　 /　 DOCUMENT AI</sub>
+
+### Invoices that keep their rows
+
+Reading a price is easy. Matching it to the right line item is harder. I compared OCR pipelines and used MinerU to extract text and tables from PDFs.
+
+`MinerU` `Python` `OCR`
 
 </td>
 </tr>
 </table>
 
----
+### Tools I use
 
-## 🛠️ Tech Stack
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,typescript,postgres,docker,aws,linux,git&perline=10" alt="Python, PyTorch, OpenCV, FastAPI, TypeScript, PostgreSQL, Docker, AWS, Linux and Git" />
 
-### Languages & Backend
-
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,fastapi" />
-
-### AI & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-
-### Infrastructure & Deployment
-
-<img src="https://skillicons.dev/icons?i=docker,postgres,aws,linux,git,github" />
-
-**Also working with:** vLLM · Qdrant · YOLO · Transformers · RAG · LiveKit · REST APIs · Vector Search
-
----
-
-## 🚧 Areas I'm Building In
-
-| Area | Focus |
-|---|---|
-| 🧠 **LLM Infrastructure** | Private deployment, inference & RAG |
-| 👁️ **Computer Vision** | Detection, monitoring & automation |
-| 🎙️ **Voice Agents** | Real-time conversational AI |
-| ⚙️ **ML Engineering** | APIs, serving & deployment |
-| 🤖 **Future Systems** | Robotics & intelligent automation |
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=built-by-dhruv&show_icons=true&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=built-by-dhruv&layout=compact&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=built-by-dhruv&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Current Direction
-
-I'm focused on building **AI systems that are useful beyond a demo**:
-
-> **Private inference → reliable integrations → production deployment → real-world automation**
-
----
-
-<div align="center">
-
-### Build things. Make them work. Make them useful.
-
-<a href="https://github.com/built-by-dhruv">
-<img src="https://img.shields.io/badge/GitHub-built--by--dhruv-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
+**Currently exploring**　Robotics and how machines turn visual information into physical actions.
