@@ -11,6 +11,8 @@ From live client interviews to cameras on a factory floor.
 
 </div>
 
+**[JustMoan](https://built-by-dhruv.github.io/JustMoan/)** · Turn off Wi-Fi. Keep talking. [Try offline voice typing on Windows and Linux →](https://built-by-dhruv.github.io/JustMoan/offline-voice-typing/)
+
 ## Selected builds
 
 <table>
